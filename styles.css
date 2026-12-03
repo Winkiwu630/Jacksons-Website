@@ -560,6 +560,7 @@ footer {
 .footer-links {
   margin-top: 10px;
   font-size: 0.82rem;
+  color: limegreen;
 }
 
 .footer-links a {
