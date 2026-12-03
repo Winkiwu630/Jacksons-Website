@@ -46,18 +46,18 @@ header {
 .hero {
   background-color: #1c1c1c;
   text-align: center;
-  padding: 24px 20px 16px;
+  padding: 13px 20px 10px;
 }
 
 h1 {
-  font-size: 1.9rem;
+  font-size: 2.4rem;
   letter-spacing: 2px;
   color: #e8e8e8;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .tagline {
-  font-size: 0.9rem;
+  font-size: 1.2rem;
   color: #a0a0a0;
   font-style: italic;
 }
@@ -167,8 +167,8 @@ nav a.active:hover { background-color: #3a3a3a; }
 .quote-banner blockquote {
   font-style: italic;
   color: #b8b8cc;
-  font-size: 0.92rem;
-  max-width: 680px;
+  font-size: 0.95rem;
+  max-width: 800px;
   margin: 0 auto;
   line-height: 1.65;
   transition: opacity 0.6s ease;
@@ -177,7 +177,7 @@ nav a.active:hover { background-color: #3a3a3a; }
 .quote-banner cite {
   display: block;
   margin-top: 6px;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-style: normal;
   color: #707088;
   font-family: Arial, sans-serif;
@@ -189,7 +189,7 @@ main {
   flex: 1;
   max-width: 900px;
   width: 100%;
-  margin: 40px auto;
+  margin: 20px auto;
   padding: 0 20px;
 }
 
@@ -491,10 +491,10 @@ h3 {
   border-left: 5px solid #4a7a5a;
   border-radius: 0 10px 10px 0;
   padding: 28px 32px;
-  margin-bottom: 24px;
+  margin-bottom: 15px;
 }
 .quote-card:last-child { margin-bottom: 0; }
-.quote-card blockquote { font-size: 1.1rem; font-style: italic; color: #2c2c2c; line-height: 1.8; }
+.quote-card blockquote { font-size: 1.3rem; font-style: italic; color: #2c2c2c; line-height: 1.8; }
 .quote-card cite { display: block; margin-top: 14px; font-size: 0.85rem; font-style: normal; color: #6b6b6b; font-family: Arial, sans-serif; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
 
 /* ── GEOMORPHOLOGY ── */
@@ -775,14 +775,14 @@ footer {
 /* ── RESPONSIVE ── */
 
 /* Wide screens: sidebar floats into the right margin */
-@media (min-width: 1480px) {
+@media (min-width: 1530px) {
   .sidebar {
     position: absolute;
     flex-direction: column;
     flex-wrap: nowrap;
-    left: calc(50% + 480px);
+    left: calc(50% + 460px);
     top: 40px;
-    width: 320px;
+    width: 280px;
     max-width: none;
     margin: 0;
     padding: 0;
