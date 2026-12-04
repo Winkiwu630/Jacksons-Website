@@ -548,13 +548,13 @@ footer {
 }
 
 .footer-credits a{
-  color: #808090;
+  color: #90ee90;
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .footer-credits a:hover { 
-  color: #c0c0d0; 
+  color: #dff1df; 
 }
 
 .footer-links {
